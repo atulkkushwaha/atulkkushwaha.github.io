@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atul Kumar Kushwaha | Modern Portfolio</title>
+<style>
+/* Modern Minimalist Portfolio CSS */
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --gray: #71717a;
+  --light-gray: #f4f4f5;
+  --border: #e4e4e7;
+  --accent: #000000;
+  
+  --font-display: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --spacing-section: 15vh;
+  --container-max: 1200px;
+}
+
+[data-theme="dark"] {
+  --bg: #09090b;
+  --text: #f8fafc;
+  --gray: #a1a1aa;
+  --light-gray: #18181b;
+  --border: #27272a;
+  --accent: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.4s ease;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 5vw;
+}
+
+/* Navigation - Floating minimalist style */
+nav {
+  position: fixed;
+  top: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(var(--bg-rgb, 255, 255, 255), 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  padding: 0.5rem 1rem;
+  border-radius: 100px;
+  z-index: 100;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+[data-theme="dark"] nav {
+  background: rgba(9, 9, 11, 0.8);
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--gray);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+nav a:hover, nav a.active {
+  color: var(--text);
+}
+
+.theme-toggle {
+  background: none;
+  border: none;
+  color: var(--text);
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Hero Section */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 10vh;
+}
+
+.hero-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1.5rem;
+  animation: fadeUp 1s ease 0s forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin-bottom: 2rem;
+  max-width: 20ch;
+  animation: fadeUp 1s ease 0.1s forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.hero-title span {
+  color: var(--gray);
+}
+
+.hero-desc {
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  color: var(--gray);
+  max-width: 60ch;
+  margin-bottom: 3rem;
+  animation: fadeUp 1s ease 0.2s forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Status Indicator */
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 100px;
+  background: var(--light-gray);
+  border: 1px solid var(--border);
+  font-size: 0.875rem;
+  font-weight: 500;
+  animation: fadeUp 1s ease 0.3s forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #10b981;
+  position: relative;
+}
+
+.status-dot::after {
+  content: '';
+  position: absolute;
+  top: -4px; right: -4px; bottom: -4px; left: -4px;
+  border-radius: 50%;
+  border: 2px solid #10b981;
+  opacity: 0;
+  animation: pulse 2s linear infinite;
+}
+
+/* Section Common */
+section {
+  padding: var(--spacing-section) 0;
+  border-top: 1px solid var(--border);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 4rem;
+}
+
+h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.section-mono {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--gray);
+}
+
+/* Experience List */
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.job-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 2rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .job-card {
+    grid-template-columns: 1fr 3fr;
+    gap: 3rem;
+  }
+}
+
+.job-card:hover {
+  background: var(--light-gray);
+  border-color: var(--text);
+  transform: translateY(-2px);
+}
+
+.job-meta {
+  color: var(--gray);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+.job-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+
+.job-company {
+  color: var(--gray);
+  font-weight: 400;
+}
+
+.job-desc {
+  color: var(--gray);
+  margin-top: 1rem;
+}
+
+/* Grid Layouts for Skills & Education */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.list-block {
+  padding: 2rem;
+  background: var(--light-gray);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+}
+
+.list-block h3 {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}
+
+.list-item-title {
+  font-weight: 500;
+}
+
+.list-item-meta {
+  font-family: var(--font-mono);
+  color: var(--gray);
+  font-size: 0.875rem;
+}
+
+/* Footers */
+footer {
+  padding: 5rem 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.footer-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  position: relative;
+}
+
+.footer-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px; left: 0; width: 100%; height: 1px;
+  background: var(--text);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.footer-links a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(2); opacity: 0; }
+}
+
+/* Stagger reveals */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#about" class="active">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#expertise">Expertise</a>
+  <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle Theme">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </button>
+</nav>
+
+<main class="container">
+  
+  <section class="hero" id="about">
+    <div class="hero-subtitle">Senior Full Stack Engineer</div>
+    <h1 class="hero-title">Atul Kumar Kushwaha <span>Architecture & AI</span></h1>
+    <p class="hero-desc">
+      14+ years architecting enterprise applications across Banking, Telecom, and Automotive. 
+      Bridging monolithic legacy systems to micro-frontends and embracing AI-driven engineering.
+    </p>
+    <div>
+      <a href="mailto:atul.2logr@gmail.com" style="text-decoration:none; color:inherit;">
+        <div class="status">
+          <div class="status-dot"></div>
+          Available for new opportunities in Kanpur, India
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="section-header">
+      <h2>Experience</h2>
+      <span class="section-mono">(2014 &mdash; 2026)</span>
+    </div>
+    
+    <div class="experience-list">
+      
+      <div class="job-card">
+        <div class="job-meta">
+          2025 &mdash; Present<br>
+          Freelance
+        </div>
+        <div>
+          <h3 class="job-title">Senior Consultant <span class="job-company">@ Quansys AI</span></h3>
+          <p class="job-desc">
+            Driving Generative AI initiatives for speech-to-text-to-speech pipelines using Wispr. 
+            Providing architectural direction across the GenAI stack and training LLMs for voice-AI capabilities.
+          </p>
+        </div>
+      </div>
+
+      <div class="job-card">
+        <div class="job-meta">
+          2022 &mdash; 2025<br>
+          Hyderabad
+        </div>
+        <div>
+          <h3 class="job-title">Technical Lead <span class="job-company">@ IBM</span></h3>
+          <p class="job-desc">
+            Led frontend modernization for BMW's UK Vehicle Registration App, moving to micro-frontend architecture. 
+            Prior to BMW, guided healthcare client (Siemens) in migrating monolithic Angular implementations to Module Federation, heavily supported by Spring Boot REST APIs.
+          </p>
+        </div>
+      </div>
+
+      <div class="job-card">
+        <div class="job-meta">
+          2021 &mdash; 2022<br>
+          Hyderabad
+        </div>
+        <div>
+          <h3 class="job-title">Senior Technical Lead <span class="job-company">@ HealthPlan Services</span></h3>
+          <p class="job-desc">
+            Directed a cross-functional DevOps, Java, and DB team migrating an on-premise legacy Java application to Google Cloud, implementing CI/CD via GitLab.
+          </p>
+        </div>
+      </div>
+
+      <div class="job-card">
+        <div class="job-meta">
+          2017 &mdash; 2021<br>
+          Hyderabad Area
+        </div>
+        <div>
+          <h3 class="job-title">Project Manager / Tech Lead <span class="job-company">@ Wipro</span></h3>
+          <p class="job-desc">
+            Managed the Mobile App Development Project for Andhra Bank (Union Bank of India). Previously worked as a backend developer building IBM MobileFirst Platform adapters.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="expertise" class="reveal">
+    <div class="section-header">
+      <h2>Expertise & Education</h2>
+      <span class="section-mono">// Skills Overview</span>
+    </div>
+    
+    <div class="grid-2">
+      <div class="list-block">
+        <h3>Technical Arsenal</h3>
+        <div class="list-item">
+          <span class="list-item-title">Backend Architecture</span>
+          <span class="list-item-meta">Java, Spring Boot, Node.js</span>
+        </div>
+        <div class="list-item">
+          <span class="list-item-title">Frontend Engineering</span>
+          <span class="list-item-meta">Angular, React, Micro-Frontends</span>
+        </div>
+        <div class="list-item">
+          <span class="list-item-title">DevOps & Cloud</span>
+          <span class="list-item-meta">GitLab CI/CD, Docker, GCP</span>
+        </div>
+        <div class="list-item">
+          <span class="list-item-title">AI & Productivity</span>
+          <span class="list-item-meta">GenAI, Wispr, GitHub Copilot</span>
+        </div>
+      </div>
+
+      <div class="list-block">
+        <h3>Academic Background</h3>
+        <div class="list-item">
+          <span class="list-item-title">M.Tech Petroleum Eng.</span>
+          <span class="list-item-meta">ISM Dhanbad (09-11)</span>
+        </div>
+        <div class="list-item">
+          <span class="list-item-title">B.Tech Chemical Eng.</span>
+          <span class="list-item-meta">UPTU (05-09)</span>
+        </div>
+        <div class="list-item">
+          <span class="list-item-title">Certifications</span>
+          <span class="list-item-meta">IBM Garage, AI Mastermind</span>
+        </div>
+        <div class="list-item">
+          <span class="list-item-title">Methodology</span>
+          <span class="list-item-meta">Certified Lean Practitioner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="https://linkedin.com/in/atulkkushwaha" target="_blank">LinkedIn</a>
+      <a href="mailto:atul.2logr@gmail.com">Email Me</a>
+      <a href="#">Back to Top</a>
+    </div>
+    <div class="section-mono">
+      © 2026 Atul Kumar Kushwaha. Built with precision.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Theme Toggle
+  const toggleTheme = () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    const target = current === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', target);
+  };
+  
+  // Set initial theme based on system preference
+  if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+
+  // Scroll Reveal Animation
+  const observerOptions = {
+    root: null,
+    rootMargin: '0px',
+    threshold: 0.1
+  };
+  
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+  
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
