@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atul Kumar Kushwaha - AI Focused Engineer Portfolio</title><style>
+:root {--bg-primary: #0a0a0a;--bg-secondary: #0f1219;--bg-tertiary: #161a22;--accent-primary: #00f3ff;--accent-secondary: #c200ff;--text-primary: #ffffff;--text-secondary: #94a3b8;--border-color: #2a3140;--font-sans: "Inter", system-ui, sans-serif;--radius: 12px;}
+[data-theme="light"] {--bg-primary: #f8fafc;--bg-secondary: #ffffff;--bg-tertiary: #f1f5f9;--accent-primary: #2563eb;--accent-secondary: #7c3aed;--text-primary: #0f172a;--text-secondary: #475569;--border-color: #e2e8f0;}
+[data-theme="gradient"] {--bg-primary: #0f172a;--bg-secondary: rgba(30, 41, 59, 0.7);--bg-tertiary: rgba(51, 65, 85, 0.5);--accent-primary: #818cf8;--accent-secondary: #f472b6;--text-primary: #f8fafc;--text-secondary: #cbd5e1;--border-color: rgba(148, 163, 184, 0.2);}
+body {font-family: var(--font-sans);background: var(--bg-primary);color: var(--text-primary);line-height: 1.6;margin: 0; padding: 0;transition: all 0.3s ease;}
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+header {display: flex; justify-content: space-between; align-items: center;padding: 30px 0; border-bottom: 1px solid var(--border-color);}
+.logo {font-size: 1.5rem; font-weight: bold;background: linear-gradient(to right, var(--accent-primary), var(--accent-secondary));-webkit-background-clip: text; -webkit-text-fill-color: transparent;}
+.theme-select {padding: 8px 12px; border-radius: 8px; border: 1px solid var(--border-color);background: var(--bg-secondary); color: var(--text-primary); cursor: pointer;}
+.hero { padding: 80px 0 60px; text-align: center; }
+h1 { font-size: 4rem; margin-bottom: 20px; line-height: 1.2;background: linear-gradient(to right, var(--text-primary), var(--text-secondary));-webkit-background-clip: text; -webkit-text-fill-color: transparent;}
+.hero p { font-size: 1.3rem; color: var(--accent-primary); max-width: 600px; margin: 0 auto 30px; }
+.section {background: var(--bg-secondary); border-radius: var(--radius);padding: 40px; margin-bottom: 40px; border: 1px solid var(--border-color);box-shadow: 0 4px 20px rgba(0,0,0,0.1);}
+h2 { font-size: 1.8rem; margin-bottom: 25px; display: flex; align-items: center; gap: 12px; }
+h2::before {content: ""; width: 4px; height: 24px; border-radius: 2px;background: linear-gradient(to bottom, var(--accent-primary), var(--accent-secondary));}
+.skills { display: flex; flex-wrap: wrap; gap: 12px; }
+.skill {background: var(--bg-tertiary); color: var(--text-primary);padding: 10px 20px; border-radius: 6px; font-size: 0.95rem;border: 1px solid var(--border-color); border-left: 2px solid var(--accent-primary);}
+.job { margin-bottom: 35px; padding-bottom: 30px; border-bottom: 1px dashed var(--border-color); }
+.job:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.job-header { display: flex; justify-content: space-between; margin-bottom: 15px; flex-wrap: wrap;}
+.job-title { font-weight: bold; font-size: 1.3rem; color: var(--text-primary); }
+.job-company { color: var(--accent-primary); }
+.job-date { color: var(--text-secondary); font-family: monospace; font-size: 0.95rem; background: var(--bg-tertiary); padding: 4px 10px; border-radius: 4px;}
+ul { padding-left: 20px; color: var(--text-secondary); line-height: 1.8; } li { margin-bottom: 8px; }
+</style></head><body>
+<div class="container"><header>
+<div class="logo">AI.Engineer // Atul</div>
+<select class="theme-select" onchange="document.documentElement.setAttribute('data-theme', this.value)">
+<option value="dark">Dark AI Neural Theme</option><option value="light">Light Minimalist</option><option value="gradient">Deep Space Gradient</option></select>
+</header><div class="hero">
+<h1>Atul Kumar Kushwaha</h1>
+<p>Technical Architect | Full Stack AI Generalist | 14+ Years</p>
+</div><div class="section"><h2>Executive Profile</h2>
+<p style="color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem;">Technical Lead and enterprise application modernization professional spanning solution delivery, full-stack engineering, technical leadership, and modernization of legacy applications. Strong background in Java, Spring Boot, Angular, Node.js, REST APIs, Micro-Frontend Architecture, Module Federation, CI/CD automation, and cloud-oriented application delivery across Banking, Healthcare, Telecom, and Automotive domains.</p></div>
+<div class="section"><h2>Core Expertise Hub</h2><div class="skills">
+<div class="skill">Micro Frontends</div><div class="skill">Module Federation</div><div class="skill">Spring Boot APIs</div><div class="skill">Angular / React.js</div>
+<div class="skill">Node.js / Express</div><div class="skill">GitHub Copilot</div><div class="skill">GitLab CI/CD</div><div class="skill">Docker</div>
+<div class="skill">Google Cloud / AWS</div><div class="skill">AI-Assisted Engineering</div></div></div>
+<div class="section"><h2>Experience Timeline</h2>
+<div class="job"><div class="job-header"><div><span class="job-title">Senior Consultant</span> <span class="job-company">| Quansys AI</span></div>
+<span class="job-date">Oct 2025 – Present</span></div><ul><li>Voice Assisted Agents using AI.</li><li>Designed and developed reusable components, libraries, and boilerplates intended to support multiple projects and technology stacks.</li><li>Applied GitHub Copilot within development workflows to support AI-assisted engineering and productivity.</li></ul></div>
+<div class="job"><div class="job-header"><div><span class="job-title">Technical Lead</span> <span class="job-company">| IBM India Pvt. Ltd. (BMW UK)</span></div>
+<span class="job-date">Apr 2023 – Mar 2025</span></div><ul><li>Led technical modernization of a legacy enterprise application with an Angular frontend and Java Spring Boot backend.</li><li>Supported evolution from a monolithic implementation toward a Micro-Frontend architecture.</li><li>Designed and developed Spring Boot APIs to support the modernized application architecture.</li></ul></div>
+<div class="job"><div class="job-header"><div><span class="job-title">Technical Lead</span> <span class="job-company">| IBM India Pvt. Ltd. (Siemens)</span></div>
+<span class="job-date">Jan 2022 – Mar 2023</span></div><ul><li>Implemented a modular frontend approach using Angular 14 and Module Federation.</li><li>Designed and modified Spring Boot backend APIs to support the migrated frontend architecture.</li></ul></div>
+<div class="job"><div class="job-header"><div><span class="job-title">Project Lead</span> <span class="job-company">| Wipro Technologies</span></div>
+<span class="job-date">Jan 2021 – Jan 2022</span></div><ul><li>Coordinated the migration of a legacy on-premises Java application to a cloud environment (GCP).</li><li>Supported DevOps automation and CI/CD implementation using GitLab CI/CD, Jenkins, and Maven.</li></ul></div></div>
+<div class="section" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; background: transparent; border: none; padding: 0; box-shadow: none;">
+<div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius); border: 1px solid var(--border-color);"><h2 style="margin-bottom: 20px;">Education</h2>
+<div style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px dashed var(--border-color);"><div style="font-weight: bold; color: var(--text-primary); font-size: 1.1rem;">M.Tech Petroleum Engineering</div><div style="color: var(--accent-primary); margin-top: 5px;">ISM Dhanbad</div><div style="color: var(--text-secondary); font-family: monospace; margin-top: 5px;">2009-2011</div></div>
+<div><div style="font-weight: bold; color: var(--text-primary); font-size: 1.1rem;">B.Tech Chemical Engineering</div><div style="color: var(--accent-primary); margin-top: 5px;">UPTU</div><div style="color: var(--text-secondary); font-family: monospace; margin-top: 5px;">2005-2009</div></div></div>
+<div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius); border: 1px solid var(--border-color);"><h2 style="margin-bottom: 20px;">Certificates</h2>
+<ul style="padding-left: 20px; margin: 0; line-height: 2;"><li>Docker Essentials (IBM)</li><li>IBM Garage Essentials</li><li>Enterprise Design Thinking</li><li>Certified Lean Practitioner</li><li>Wipro Certified Frontline Manager</li></ul></div></div>
+</div></body></html>
