@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#FFD23F"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFBEB" stroke="#141414" stroke-width="10"/>
+  <rect x="340" y="100" width="520" height="68" rx="14" fill="#FF595E" stroke="#141414" stroke-width="6"/>
+  <text x="600" y="148" text-anchor="middle" font-family="Impact, sans-serif" font-size="38" fill="#FFFFFF" letter-spacing="3">NOW PLAYING!</text>
+  <text x="600" y="310" text-anchor="middle" font-family="Impact, sans-serif" font-size="78" fill="#141414" letter-spacing="2">ATUL KUMAR KUSHWAHA</text>
+  <text x="600" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#1982C4">Technical Architect | Solution Architect | AI Generalist</text>
+  <text x="600" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#141414">A Slapstick Chase Through 14+ Years of Engineering!</text>
+</svg>

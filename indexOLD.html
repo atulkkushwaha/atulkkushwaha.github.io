@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Atul Kumar Kushwaha - Technical Architect</title>
+<style>
+:root{--bg:#f0f5fb;--c:#1a1a1a;--accent:#2563eb;--light:#fff;--dark:#1a1a1a}
+[data-theme=dark]{--bg:#0f172a;--c:#e2e8f0;--accent:#4ade80}
+[data-theme=creative]{--bg:#fff5f7;--accent:#ec4899}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--bg);color:var(--c);margin:0}
+a{color:var(--accent)}
+.container{max-width:1000px;margin:0 auto;background:var(--light);min-height:calc(100vh-60px)}
+header{padding:40px;text-align:center;border-bottom:2px solid var(--bg)}
+.theme-select{position:fixed;top:16px;right:20px;background:var(--light);padding:8px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.1);z-index:100}
+.theme-select select{padding:6px 12px;border-radius:4px;border:1px solid #ddd;background:var(--bg);cursor:pointer}
+h1{color:var(--accent);margin:0 0 10px}
+h2{color:var(--accent);font-size:1.4rem;margin:30px 0 15px}
+section{padding:0 40px}
+.job{margin-bottom:25px}
+.job-title{font-weight:600;color:var(--c)}
+.job-company{color:var(--accent)}
+.job-date{color:#666;font-size:.9rem}
+ul{margin:5px 0 10px 20px}
+.content{padding:0 40px 40px}
+</style>
+</head>
+<body>
+<div class="theme-select">
+<select onchange="document.documentElement.dataTheme=this.value||'';localStorage.t=document.documentElement.dataset.theme">
+<option value="">Modern</option>
+<option value="dark">Dark</option>
+<option value="creative">Creative</option>
+</select>
+</div>
+<div class="container">
+<header>
+<h1>Atul Kumar Kushwaha</h1>
+<div style="color:#666;margin-bottom:15px">Technical Architect | Solution Architect | AI Generalist | 14+ Years</div>
+<div style="font-size:.95rem;color:#666">Kanpur | +91 9871113699 | <a href="mailto:atul.2logr@gmail.com">atul.2logr@gmail.com</a> | <a href="https://linkedin.com/in/atulkkushwaha">linkedin.com/in/atulkkushwaha</a></div>
+</header>
+<section>
+<h2>Executive Profile</h2>
+<p>Enterprise application modernization professional with 14+ years across Java, Spring Boot, Angular, Micro-Frontends, Module Federation, CI/CD, Cloud. Led cross-functional teams across Banking, Healthcare, Telecom, Automotive.</p>
+</section>
+<section>
+<h2>Core Expertise</h2>
+<strong>Architecture:</strong> Micro Frontends | Module Federation | REST APIs | Legacy Modernization<br>
+<strong>Backend:</strong> Java | J2EE | Spring Boot | Node.js | Express.js<br>
+<strong>Frontend:</strong> Angular | TypeScript | React.js | JavaScript<br>
+<strong>DevOps/AI:</strong> GitHub Copilot | GitLab CI/CD | Jenkins | Docker | GCP/AWS
+</section>
+<section>
+<h2>Professional Experience</h2>
+<div class="job">
+<div class="job-header"><span class="job-title">Senior Consultant</span> <span class="job-company">| Quansys AI</span> <span class="job-date">Oct 2025 - Present</span></div>
+<ul><li>Voice Assisted Agents using AI</li><li>Reusable components & boilerplates across Java, Angular, Node.js</li><li>AI-assisted engineering with GitHub Copilot</li></ul>
+</div>
+<div class="job">
+<div class="job-header"><span class="job-title">Technical Lead</span> <span class="job-company">| IBM</span> <span class="job-date">Apr 2023 - Mar 2025</span></div>
+<ul><li>BMW UK - Angular frontend modernization to Micro-Frontends</li><li>Spring Boot API design and evolution</li><li>Angular Material, AG Grid integration</li></ul>
+</div>
+<div class="job">
+<div class="job-header"><span class="job-title">Project Lead</span> <span class="job-company">| Wipro</span> <span class="job-date">Jan 2021 - Jan 2022</span></div>
+<ul><li>Cloud migration, DevOps automation with GitLab CI/CD, Jenkins</li></ul>
+</div>
+</section>
+<section>
+<h2>Education</h2>
+<div style="display:flex;gap:40px">
+<div><strong>M.Tech Petroleum Engineering</strong><br>ISM Dhanbad (2009-2011)</div>
+<div><strong>B.Tech Chemical Engineering</strong><br>U.P. Technical University (2005-2009)</div>
+</div>
+</section>
+<section>
+<h2>Certifications</h2>
+Docker Essentials (IBM), IBM Garage Essentials, Enterprise Design Thinking, Certified Lean Practitioner (Wipro)
+</section>
+</div>
+<script>
+onload=function(){var t=localStorage.t;if(t){document.documentElement.dataset.theme=t}}
+</script>
+</body>
+</html>

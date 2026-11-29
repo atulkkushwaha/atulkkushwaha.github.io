@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#060B18"/>
+  <circle cx="600" cy="240" r="220" fill="#38BDF8" fill-opacity="0.12"/>
+  <polygon points="600,90 690,145 690,255 600,310 510,255 510,145" fill="#0D1528" stroke="#F59E0B" stroke-width="6"/>
+  <text x="600" y="220" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="64" fill="#38BDF8">AK</text>
+  <text x="600" y="400" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="60" fill="#F1F5F9">ATUL KUMAR KUSHWAHA</text>
+  <text x="600" y="460" text-anchor="middle" font-family="monospace" font-size="28" fill="#FBBF24">14+ YEARS OF SAVING LEGACY SYSTEMS</text>
+  <text x="600" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#94A3B8">Technical Architect | Solution Architect | AI Generalist</text>
+</svg>

@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  :focus-visible {
+    outline: 3px solid #38bdf8;
+    outline-offset: 3px;
+  }
+}
+
+/* Halftone comic dot overlay */
+.bg-halftone-dark {
+  background-image: radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.bg-halftone-comic {
+  background-image: radial-gradient(rgba(20, 20, 20, 0.14) 1.5px, transparent 1.5px);
+  background-size: 14px 14px;
+}
+
+/* Subtle HUD scanlines for Hero theme */
+.bg-hud-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle film grain for Cartoon theme */
+.bg-film-grain {
+  background-image: radial-gradient(rgba(20, 20, 20, 0.06) 1px, transparent 0);
+  background-size: 6px 6px;
+}
+
+.cartoon-outline {
+  border: 3px solid #141414;
+}
+
+.cartoon-text-shadow {
+  text-shadow: 3px 3px 0px #141414;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
