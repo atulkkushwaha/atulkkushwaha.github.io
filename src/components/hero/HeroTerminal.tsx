@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Terminal, X } from 'lucide-react';
 import { CERTIFICATIONS, EXPERIENCE, PROFILE, SKILL_GROUPS } from '../../data/content';
 
